@@ -57,3 +57,24 @@
 | Тестирование | JUnit 5, Spring Boot Test (WebMvcTest) |
 | Сборка | Maven Wrapper |
 | Frontend | React (через Docker-контейнер) |
+
+---
+
+## 🚀 Как запустить проект локально
+
+1. Установи **Java 17** и **Maven**  
+2. Клонируй репозиторий  
+3. Запусти:
+   ```bash
+   ./mvnw spring-boot:run
+   ```
+4. Приложение будет доступно на  
+   👉 http://localhost:8080  
+
+---
+
+📘 Для подробной информации переходи в разделы Wiki:
+- [Architecture](https://github.com/leannann/resale-market/wiki/Architecture)
+- [API](https://github.com/leannann/resale-market/wiki/API)
+- [Dev-Guide](https://github.com/leannann/resale-market/wiki/Dev-Guide)
+- [Glossary](https://github.com/leannann/resale-market/wiki/Glossary)
