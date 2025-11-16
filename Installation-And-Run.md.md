@@ -18,7 +18,7 @@
 3.  Поднимите инфраструктуру:
 
     ``` bash
-    docker run -p 3000:3000 --rm ghcr.io/bizinmitya/front-react-avito:v1.19
+    docker-compose up -d
     ```
 
 4.  Соберите и запустите приложение:
@@ -29,3 +29,11 @@
     ```
 
 5.  Приложение будет доступно по адресу: 👉 http://localhost:8080
+
+6.  Чтобы запустить фронтенд с помощью установленного Docker, нужно открыть терминал и выполнить следующую команду:
+
+docker run -p 3000:3000 --rm ghcr.io/bizinmitya/front-react-avito:v1.19
+
+    ``` bash
+    docker run -p 3000:3000 --rm ghcr.io/bizinmitya/front-react-avito:v1.19
+    ```
