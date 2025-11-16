@@ -50,6 +50,8 @@
 - Lombok
 
 ---
+<img width="1812" height="638" alt="architecture-diagram" src="https://github.com/user-attachments/assets/1b8ba6d6-dee7-4493-814f-69bfb46f0884" />
 
-![UML](http://www.plantuml.com/plantuml/png/fLhDRXit4BxhAHOwIPKijDV042...gz7NJ6IGT5Bck5aSe9FvDfUhxl-bY9j4Ysz7vZIKIOfpGY-TVLUxpdO8F_ppty0)
+
+
 
