@@ -49,8 +49,12 @@
 - PostgreSQL / H2
 - Lombok
 
----
-<img width="1812" height="638" alt="architecture-diagram" src="https://github.com/user-attachments/assets/1b8ba6d6-dee7-4493-814f-69bfb46f0884" />
+## UML-диаграмма
+
+> **Рисунок 1. Архитектурная диаграмма проекта**  
+> Показывает основные классы и связи между ними.
+
+![Архитектура](https://github.com/user-attachments/assets/1b8ba6d6-dee7-4493-814f-69bfb46f0884)
 
 
 
