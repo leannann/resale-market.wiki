@@ -16,7 +16,6 @@
 
 Связи:
 
-```text
 users (1) ─── (N) ads
 users (1) ─── (N) comments
 ads   (1) ─── (N) comments
@@ -58,8 +57,7 @@ UNIQUE (email) — уникальный логин
 CREATE INDEX idx_users_email ON users(email);
 
 2.3. Пример DDL (PostgreSQL)
-sql
-Copy code
+
 CREATE TABLE users (
     id          SERIAL PRIMARY KEY,
     email       VARCHAR(30)  NOT NULL UNIQUE,
@@ -89,8 +87,6 @@ image_url	VARCHAR(255)	NOT NULL	Путь к изображению объявл�
 3.2. Связи
 author_id — внешний ключ на users.id
 
-sql
-Copy code
 ALTER TABLE ads
 ADD CONSTRAINT fk_ads_author
 FOREIGN KEY (author_id) REFERENCES users(id);
@@ -104,8 +100,7 @@ CREATE INDEX idx_ads_author_id ON ads(author_id);
 CREATE INDEX idx_ads_title ON ads(LOWER(title)); — для поиска по названию (findByTitleContainingIgnoreCase).
 
 3.4. Пример DDL
-sql
-Copy code
+
 CREATE TABLE ads (
     id          SERIAL PRIMARY KEY,
     author_id   INT           NOT NULL,
@@ -137,8 +132,6 @@ ad_id — внешний ключ на ads.id
 
 author_id — внешний ключ на users.id
 
-sql
-Copy code
 ALTER TABLE comments
 ADD CONSTRAINT fk_comments_ad
 FOREIGN KEY (ad_id) REFERENCES ads(id);
@@ -158,8 +151,7 @@ CREATE INDEX idx_comments_author_id ON comments(author_id);
 CREATE INDEX idx_comments_created_at ON comments(created_at);
 
 4.4. Пример DDL
-sql
-Copy code
+
 CREATE TABLE comments (
     id          SERIAL PRIMARY KEY,
     ad_id       INT           NOT NULL,
@@ -172,8 +164,7 @@ CREATE TABLE comments (
         FOREIGN KEY (author_id) REFERENCES users(id)
 );
 5. Связи между таблицами (обзор)
-text
-Copy code
+
 users
   ├── (1)───(N) ads
   │           └── author_id → users.id
@@ -196,16 +187,12 @@ ads
 
 Сами файлы хранятся в файловой системе:
 
-text
-Copy code
 uploads/images/
    ├── avatars/   # аватары пользователей
    └── ads/       # изображения объявлений
 7. Пример полной схемы (DDL)
 Для наглядности — пример полного SQL-скрипта создания схемы (упрощённо, без индексов):
 
-sql
-Copy code
 CREATE TABLE users (
     id          SERIAL PRIMARY KEY,
     email       VARCHAR(30)  NOT NULL UNIQUE,
