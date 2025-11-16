@@ -24,7 +24,6 @@
 
 Общая схема:
 
-```text
 ┌─────────────────────────────┐
 │       Frontend (React)      │
 │    (http://localhost:3000)  │
@@ -52,11 +51,10 @@
 ┌─────────────────────────────┐
 │   File System (uploads/)    │  (images/ads, images/avatars)
 └─────────────────────────────┘
+
 3. Структура проекта
 Корневая структура Java-пакетов:
 
-text
-Copy code
 src/main/java/ru/skypro/homework
 │
 ├── config/           # Конфигурации (Security, OpenAPI, CORS)
@@ -73,6 +71,7 @@ src/main/java/ru/skypro/homework
     ├── comment/      # Работа с комментариями (CommentService)
     ├── image/        # Работа с изображениями (ImageService)
     └── user/         # Профиль пользователя (UserService)
+
 4. Описание слоёв
 4.1. Слой контроллеров (controller)
 Контроллеры:
@@ -361,8 +360,6 @@ BasicAuthCorsFilter (наследуется от OncePerRequestFilter):
 4.8. Работа с изображениями (service.image, ImageController)
 Файлы изображений сохраняются на диск в корень, указанный в application.properties (по умолчанию):
 
-properties
-Copy code
 app.image.upload-dir=uploads/images/
 app.image.base-url=http://localhost:8080
 Директории:
@@ -387,8 +384,6 @@ uploads/images/ads — изображения объявлений.
 
 ImageController предоставляет эндпоинт:
 
-text
-Copy code
 GET /images/{subfolder}/{filename}
 который:
 
@@ -575,8 +570,7 @@ DELETE /ads/{adId}/comments/{commentId} — удалить комментари�
 
 6. Модель данных
 6.1. ER-диаграмма (текстовая)
-text
-Copy code
+
 User (1) ─── (N) Ad (1) ─── (N) Comment
 Один пользователь может создать много объявлений.
 
