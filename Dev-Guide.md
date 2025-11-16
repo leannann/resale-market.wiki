@@ -14,7 +14,8 @@
    ```bash
    cd resale-market
    ```
-4. Настройте контейнер и установите права доступа
+4. Настройте контейнер и установите права доступа:
+    ```bash
 docker-compose up -d
 mvn clean package
 docker run -d --name my_postgres_container -e POSTGRES_PASSWORD=123 -p 5433:5432 postgres
@@ -53,6 +54,7 @@ FROM
 pg_tables
 WHERE
 schemaname = 'public';"
+ ```
 
 5. Запустите приложение:
    ```bash
