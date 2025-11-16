@@ -18,20 +18,14 @@
 3.  Поднимите инфраструктуру:
 
     ``` bash
-    docker-compose up -d
+    docker run -p 3000:3000 --rm ghcr.io/bizinmitya/front-react-avito:v1.19
     ```
 
-4.  Проверьте работу базы данных (опционально):
-
-    ``` bash
-    docker exec -it resale_market_db psql -U app_user -d resale_market -c "SELECT 1;"
-    ```
-
-5.  Соберите и запустите приложение:
+4.  Соберите и запустите приложение:
 
     ``` bash
     mvn clean package
     ./mvnw spring-boot:run
     ```
 
-6.  Приложение будет доступно по адресу: 👉 http://localhost:8080
+5.  Приложение будет доступно по адресу: 👉 http://localhost:8080
