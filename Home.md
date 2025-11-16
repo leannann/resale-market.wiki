@@ -27,10 +27,6 @@
 - [Документация контроллеров](Controllers-Documentation.md)  
 - [Документация сервисов](Services-Documentation.md)  
 - [Безопасность](Security.md)  
-- [Работа с изображениями](Images-Handling.md)  
-- [Ошибки и решения](Troubleshooting.md)  
-- [Гайд разработчика](Developer-Guide.md)  
-- [План развития проекта](TODO-Roadmap.md)
 
 ---
 
