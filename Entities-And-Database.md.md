@@ -16,9 +16,11 @@
 
 Связи:
 
+```text
 users (1) ─── (N) ads
 users (1) ─── (N) comments
 ads   (1) ─── (N) comments
+
 
 То есть:
 
